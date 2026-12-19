@@ -1,0 +1,2117 @@
+{
+  "format": "Memecraft-Projekt",
+  "schema": 1,
+  "name": "Memecraft",
+  "codec": "nano",
+  "slots": [
+    {
+      "key": "ui/click",
+      "hint": "Menüschaltfläche",
+      "picks": [
+        95,
+        96,
+        97
+      ]
+    },
+    {
+      "key": "ui/confirm",
+      "hint": "Bestätigen",
+      "picks": [
+        98,
+        99
+      ]
+    },
+    {
+      "key": "ui/back",
+      "hint": "Zurück",
+      "picks": [
+        100,
+        101
+      ]
+    },
+    {
+      "key": "ui/error",
+      "hint": "Fehler oder fehlende Materialien",
+      "picks": [
+        102,
+        103
+      ]
+    },
+    {
+      "key": "inventory/open",
+      "hint": "Inventar öffnen",
+      "picks": [
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "key": "inventory/close",
+      "hint": "Inventar schließen",
+      "picks": [
+        242,
+        243
+      ]
+    },
+    {
+      "key": "inventory/move",
+      "hint": "Gegenstand auswählen oder verschieben",
+      "picks": [
+        244,
+        245,
+        246
+      ]
+    },
+    {
+      "key": "inventory/transfer",
+      "hint": "Stapel transferieren",
+      "picks": [
+        247,
+        248,
+        249
+      ]
+    },
+    {
+      "key": "inventory/pickup",
+      "hint": "Gegenstand aufsammeln",
+      "picks": [
+        250,
+        251,
+        252
+      ]
+    },
+    {
+      "key": "craft/success",
+      "hint": "Herstellung gelungen",
+      "picks": [
+        257,
+        258
+      ]
+    },
+    {
+      "key": "trade/hello",
+      "hint": "Händler begrüßt",
+      "picks": [
+        337,
+        338
+      ]
+    },
+    {
+      "key": "trade/success",
+      "hint": "Handel gelungen",
+      "picks": [
+        253,
+        254,
+        255,
+        256
+      ]
+    },
+    {
+      "key": "trade/fail",
+      "hint": "Handel abgelehnt",
+      "picks": [
+        259,
+        260
+      ]
+    },
+    {
+      "key": "player/jump",
+      "hint": "Absprung",
+      "picks": [
+        149,
+        150,
+        151
+      ]
+    },
+    {
+      "key": "player/land",
+      "hint": "Landung",
+      "picks": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "key": "player/hard_land",
+      "hint": "Schwere Landung",
+      "picks": [
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "key": "player/hit",
+      "hint": "Leichter Treffer",
+      "picks": [
+        304,
+        305,
+        306
+      ]
+    },
+    {
+      "key": "player/heavy_hit",
+      "hint": "Schwerer Treffer",
+      "picks": [
+        307,
+        308,
+        309
+      ]
+    },
+    {
+      "key": "player/death",
+      "hint": "Tod",
+      "picks": [
+        310,
+        311,
+        312
+      ]
+    },
+    {
+      "key": "player/eat",
+      "hint": "Essen und Kauen",
+      "picks": [
+        79,
+        80,
+        81
+      ]
+    },
+    {
+      "key": "player/swallow",
+      "hint": "Schlucken",
+      "picks": [
+        298,
+        299,
+        300
+      ]
+    },
+    {
+      "key": "player/heal",
+      "hint": "Heilung",
+      "picks": [
+        301,
+        302,
+        303
+      ]
+    },
+    {
+      "key": "player/hunger",
+      "hint": "Hungerwarnung",
+      "picks": [
+        313,
+        314
+      ]
+    },
+    {
+      "key": "player/frost",
+      "hint": "Erfrieren",
+      "picks": [
+        315,
+        316
+      ]
+    },
+    {
+      "key": "player/air",
+      "hint": "Luft wird knapp",
+      "picks": [
+        317,
+        318
+      ]
+    },
+    {
+      "key": "water/enter",
+      "hint": "Eintauchen",
+      "picks": [
+        261,
+        262,
+        263
+      ]
+    },
+    {
+      "key": "water/exit",
+      "hint": "Auftauchen",
+      "picks": [
+        264,
+        265,
+        266
+      ]
+    },
+    {
+      "key": "water/swim",
+      "hint": "Schwimmen in Bewegung",
+      "picks": [
+        69
+      ]
+    },
+    {
+      "key": "water/fill",
+      "hint": "Eimer füllen",
+      "picks": [
+        267,
+        268
+      ]
+    },
+    {
+      "key": "water/empty",
+      "hint": "Eimer leeren",
+      "picks": [
+        269,
+        270
+      ]
+    },
+    {
+      "key": "lava/fill",
+      "hint": "Lavaeimer füllen",
+      "picks": [
+        449,
+        450
+      ]
+    },
+    {
+      "key": "lava/empty",
+      "hint": "Lavaeimer leeren",
+      "picks": [
+        451,
+        452
+      ]
+    },
+    {
+      "key": "condensate/bucket",
+      "hint": "Kondensat schöpfen oder gießen",
+      "picks": [
+        453,
+        454
+      ]
+    },
+    {
+      "key": "doner/speed",
+      "hint": "Döner-Geschwindigkeit beginnt",
+      "picks": [
+        470,
+        471,
+        472
+      ]
+    },
+    {
+      "key": "doner/flight",
+      "hint": "Drei Döner aktivieren Flugkraft",
+      "picks": [
+        6001,
+        473,
+        474
+      ]
+    },
+    {
+      "key": "doner/end",
+      "hint": "Dönerkraft endet",
+      "picks": [
+        476,
+        477
+      ]
+    },
+    {
+      "key": "doner/shadow",
+      "hint": "Schattendöner",
+      "picks": [
+        485,
+        486
+      ]
+    },
+    {
+      "key": "doner/rust",
+      "hint": "Rostkraft",
+      "picks": [
+        478,
+        479,
+        480
+      ]
+    },
+    {
+      "key": "doner/frost",
+      "hint": "Frostkraft",
+      "picks": [
+        170,
+        171,
+        172
+      ]
+    },
+    {
+      "key": "doner/crystal",
+      "hint": "Kristallkraft",
+      "picks": [
+        481,
+        482,
+        483
+      ]
+    },
+    {
+      "key": "tool/break",
+      "hint": "Werkzeug zerbricht",
+      "picks": [
+        224,
+        225,
+        226
+      ]
+    },
+    {
+      "key": "chest/open",
+      "hint": "Kiste öffnen",
+      "picks": [
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "key": "chest/close",
+      "hint": "Kiste schließen",
+      "picks": [
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "key": "door/open",
+      "hint": "Tür oder Klappe öffnen",
+      "picks": [
+        227,
+        228
+      ]
+    },
+    {
+      "key": "door/close",
+      "hint": "Tür oder Klappe schließen",
+      "picks": [
+        229,
+        230
+      ]
+    },
+    {
+      "key": "bed/sleep",
+      "hint": "Schlafsack benutzen",
+      "picks": [
+        231,
+        232
+      ]
+    },
+    {
+      "key": "bed/wake",
+      "hint": "Aufwachen",
+      "picks": [
+        233,
+        234
+      ]
+    },
+    {
+      "key": "power/switch_on",
+      "hint": "Schalter ein",
+      "picks": [
+        82,
+        83,
+        84
+      ]
+    },
+    {
+      "key": "power/switch_off",
+      "hint": "Schalter aus",
+      "picks": [
+        85,
+        86,
+        87
+      ]
+    },
+    {
+      "key": "power/flash_on",
+      "hint": "Taschenlampe an",
+      "picks": [
+        91,
+        92
+      ]
+    },
+    {
+      "key": "power/flash_off",
+      "hint": "Taschenlampe aus",
+      "picks": [
+        93,
+        94
+      ]
+    },
+    {
+      "key": "power/empty",
+      "hint": "Energie leer",
+      "picks": [
+        112
+      ]
+    },
+    {
+      "key": "power/generator_start",
+      "hint": "Generator startet",
+      "picks": [
+        113
+      ]
+    },
+    {
+      "key": "power/generator",
+      "hint": "Generator läuft",
+      "picks": [
+        114
+      ]
+    },
+    {
+      "key": "power/generator_stop",
+      "hint": "Generator stoppt",
+      "picks": [
+        115
+      ]
+    },
+    {
+      "key": "power/motor",
+      "hint": "Elektromotor läuft",
+      "picks": [
+        105
+      ]
+    },
+    {
+      "key": "power/charge_start",
+      "hint": "Laden beginnt",
+      "picks": [
+        107,
+        108
+      ]
+    },
+    {
+      "key": "power/charge",
+      "hint": "Ladebrummen",
+      "picks": [
+        109
+      ]
+    },
+    {
+      "key": "power/charge_end",
+      "hint": "Laden beendet",
+      "picks": [
+        110,
+        111
+      ]
+    },
+    {
+      "key": "vehicle/enter",
+      "hint": "Einsteigen",
+      "picks": [
+        367,
+        368
+      ]
+    },
+    {
+      "key": "vehicle/exit",
+      "hint": "Aussteigen",
+      "picks": [
+        369,
+        370
+      ]
+    },
+    {
+      "key": "vehicle/start_fail",
+      "hint": "Erfolgloser Start",
+      "picks": [
+        373,
+        374
+      ]
+    },
+    {
+      "key": "vehicle/collision",
+      "hint": "Fahrzeug stößt an",
+      "picks": [
+        378,
+        379,
+        380
+      ]
+    },
+    {
+      "key": "vehicle/refuel",
+      "hint": "Betanken",
+      "picks": [
+        381,
+        382
+      ]
+    },
+    {
+      "key": "vehicle/fuel_low",
+      "hint": "Tankwarnung",
+      "picks": [
+        383
+      ]
+    },
+    {
+      "key": "vehicle/fuel_empty",
+      "hint": "Tank leer",
+      "picks": [
+        384
+      ]
+    },
+    {
+      "key": "vehicle/hydraulic",
+      "hint": "Hydraulik und Schaufel",
+      "picks": [
+        388,
+        389,
+        390
+      ]
+    },
+    {
+      "key": "vehicle/dig",
+      "hint": "Baggerarbeit",
+      "picks": [
+        391,
+        392,
+        393
+      ]
+    },
+    {
+      "key": "vehicle/plow",
+      "hint": "Bodenbearbeitung",
+      "picks": [
+        397,
+        398,
+        399
+      ]
+    },
+    {
+      "key": "vehicle/grade",
+      "hint": "Planieren",
+      "picks": [
+        394,
+        395,
+        396
+      ]
+    },
+    {
+      "key": "vehicle/tracks",
+      "hint": "Kettenlauf",
+      "picks": [
+        386
+      ]
+    },
+    {
+      "key": "vehicle/tank_fire",
+      "hint": "Panzer feuert",
+      "picks": [
+        404,
+        405,
+        406
+      ]
+    },
+    {
+      "key": "vehicle/tank_hit",
+      "hint": "Einschlag",
+      "picks": [
+        407,
+        408,
+        409
+      ]
+    },
+    {
+      "key": "vehicle/tank_reload",
+      "hint": "Panzer lädt nach",
+      "picks": [
+        401,
+        402,
+        403
+      ]
+    },
+    {
+      "key": "vehicle/afterburner_on",
+      "hint": "Nachbrenner ein",
+      "picks": [
+        418,
+        419
+      ]
+    },
+    {
+      "key": "vehicle/afterburner_off",
+      "hint": "Nachbrenner aus",
+      "picks": [
+        420,
+        421
+      ]
+    },
+    {
+      "key": "vehicle/wind",
+      "hint": "Fahrtwind",
+      "picks": [
+        422
+      ]
+    },
+    {
+      "key": "vehicle/stage",
+      "hint": "Raketentrennung",
+      "picks": [
+        430,
+        431,
+        432
+      ]
+    },
+    {
+      "key": "vehicle/cabin",
+      "hint": "Kabinenbrummen",
+      "picks": [
+        436
+      ]
+    },
+    {
+      "key": "vehicle/rocket_upper",
+      "hint": "Oberstufentriebwerk",
+      "picks": [
+        427
+      ]
+    },
+    {
+      "key": "vehicle/reentry",
+      "hint": "Wiedereintritt",
+      "picks": [
+        437,
+        438
+      ]
+    },
+    {
+      "key": "gear/glide",
+      "hint": "Gleiter entfaltet",
+      "picks": [
+        439,
+        440
+      ]
+    },
+    {
+      "key": "gear/parachute",
+      "hint": "Fallschirm öffnet",
+      "picks": [
+        441,
+        442,
+        443
+      ]
+    },
+    {
+      "key": "gear/flutter",
+      "hint": "Fallschirm flattert",
+      "picks": [
+        444
+      ]
+    },
+    {
+      "key": "boat/enter",
+      "hint": "Boot besteigen",
+      "picks": [
+        275,
+        276
+      ]
+    },
+    {
+      "key": "boat/exit",
+      "hint": "Boot verlassen",
+      "picks": [
+        277,
+        278
+      ]
+    },
+    {
+      "key": "boat/loop",
+      "hint": "Wasser am Bootsrumpf",
+      "picks": [
+        274
+      ]
+    },
+    {
+      "key": "boat/collision",
+      "hint": "Boot stößt an",
+      "picks": [
+        279,
+        280
+      ]
+    },
+    {
+      "key": "mob/sheep",
+      "hint": "Schaf blökt",
+      "picks": [
+        319,
+        320,
+        321
+      ]
+    },
+    {
+      "key": "mob/hoof",
+      "hint": "Hufe und Schritte",
+      "picks": [
+        322,
+        323,
+        324
+      ]
+    },
+    {
+      "key": "mob/zombie",
+      "hint": "Zombie-Schaf",
+      "picks": [
+        325,
+        326,
+        327
+      ]
+    },
+    {
+      "key": "mob/goat",
+      "hint": "Alien-Ziege",
+      "picks": [
+        328,
+        329,
+        330
+      ]
+    },
+    {
+      "key": "mob/hit",
+      "hint": "Kreatur getroffen",
+      "picks": [
+        331,
+        332,
+        333
+      ]
+    },
+    {
+      "key": "mob/death",
+      "hint": "Kreatur stirbt",
+      "picks": [
+        334,
+        335,
+        336
+      ]
+    },
+    {
+      "key": "mob/fuse",
+      "hint": "Zischender Explosionsgegner",
+      "picks": [
+        3067,
+        3068,
+        3069
+      ]
+    },
+    {
+      "key": "mob/bat",
+      "hint": "Fledermausruf",
+      "picks": [
+        346,
+        347,
+        348
+      ]
+    },
+    {
+      "key": "mob/splash",
+      "hint": "Meerestier schwimmt",
+      "picks": [
+        349,
+        350,
+        351
+      ]
+    },
+    {
+      "key": "mob/fish_hit",
+      "hint": "Nasser Treffer",
+      "picks": [
+        355,
+        356,
+        357
+      ]
+    },
+    {
+      "key": "mob/bite",
+      "hint": "Biss",
+      "picks": [
+        358,
+        359,
+        360
+      ]
+    },
+    {
+      "key": "mob/sting",
+      "hint": "Quallenstich",
+      "picks": [
+        361,
+        362,
+        363
+      ]
+    },
+    {
+      "key": "mob/zap",
+      "hint": "Elektrische Entladung",
+      "picks": [
+        364,
+        365,
+        366
+      ]
+    },
+    {
+      "key": "ambient/forest",
+      "hint": "Wald und Vögel",
+      "picks": [
+        116,
+        117
+      ]
+    },
+    {
+      "key": "ambient/wind",
+      "hint": "Wind auf freier Fläche",
+      "picks": [
+        130
+      ]
+    },
+    {
+      "key": "ambient/thin",
+      "hint": "Dünner Wind als leise Dauerschleife",
+      "picks": [
+        1212,
+        1216
+      ]
+    },
+    {
+      "key": "ambient/night",
+      "hint": "Nachtinsekten",
+      "picks": [
+        129
+      ]
+    },
+    {
+      "key": "ambient/cave",
+      "hint": "Höhlenluft",
+      "picks": [
+        289
+      ]
+    },
+    {
+      "key": "ambient/drip",
+      "hint": "Höhlentropfen",
+      "picks": [
+        290,
+        291,
+        292
+      ]
+    },
+    {
+      "key": "ambient/ocean",
+      "hint": "Brandung",
+      "picks": [
+        273
+      ]
+    },
+    {
+      "key": "ambient/underwater",
+      "hint": "Unterwasseratmosphäre",
+      "picks": [
+        281
+      ]
+    },
+    {
+      "key": "ambient/rain",
+      "hint": "Regen draußen",
+      "picks": [
+        282
+      ]
+    },
+    {
+      "key": "ambient/rain_roof",
+      "hint": "Regen unter Dach",
+      "picks": [
+        283
+      ]
+    },
+    {
+      "key": "ambient/storm",
+      "hint": "Sturmwind",
+      "picks": [
+        284
+      ]
+    },
+    {
+      "key": "ambient/thunder",
+      "hint": "Ferner Donner",
+      "picks": [
+        285
+      ]
+    },
+    {
+      "key": "ambient/lightning",
+      "hint": "Naher Blitzschlag",
+      "picks": [
+        286,
+        287,
+        288
+      ]
+    },
+    {
+      "key": "ambient/lava",
+      "hint": "Lavablasen",
+      "picks": [
+        455,
+        456,
+        457
+      ]
+    },
+    {
+      "key": "ambient/steam",
+      "hint": "Lava kühlt ab",
+      "picks": [
+        458
+      ]
+    },
+    {
+      "key": "ambient/rumble",
+      "hint": "Vulkan grollt",
+      "picks": [
+        459,
+        460
+      ]
+    },
+    {
+      "key": "ambient/eruption",
+      "hint": "Vulkanausbruch",
+      "picks": [
+        461,
+        462,
+        463
+      ]
+    },
+    {
+      "key": "ambient/explosion",
+      "hint": "Kleine Explosion",
+      "picks": [
+        464,
+        465,
+        466
+      ]
+    },
+    {
+      "key": "ambient/debris",
+      "hint": "Gesteinseinschlag",
+      "picks": [
+        467,
+        468,
+        469
+      ]
+    },
+    {
+      "key": "ambient/shadow",
+      "hint": "Schattenwelt und Rissbrummen",
+      "picks": [
+        484
+      ]
+    },
+    {
+      "key": "portal/enter",
+      "hint": "Schattenportal betreten",
+      "picks": [
+        487,
+        488
+      ]
+    },
+    {
+      "key": "portal/exit",
+      "hint": "Schattenportal verlassen",
+      "picks": [
+        489,
+        490
+      ]
+    },
+    {
+      "key": "block/grass/step",
+      "hint": "Schritte, Material grass",
+      "picks": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "key": "block/grass/run",
+      "hint": "Rennen, Material grass",
+      "picks": [
+        131,
+        132,
+        133
+      ]
+    },
+    {
+      "key": "block/grass/hit",
+      "hint": "Block anschlagen, Material grass",
+      "picks": [
+        179,
+        180,
+        181
+      ]
+    },
+    {
+      "key": "block/grass/break",
+      "hint": "Block zerbrechen, Material grass",
+      "picks": [
+        182,
+        183,
+        184
+      ]
+    },
+    {
+      "key": "block/grass/place",
+      "hint": "Block platzieren, Material grass",
+      "picks": [
+        185,
+        186,
+        187
+      ]
+    },
+    {
+      "key": "block/dirt/step",
+      "hint": "Schritte, Material dirt",
+      "picks": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "key": "block/dirt/run",
+      "hint": "Rennen, Material dirt",
+      "picks": [
+        134,
+        135,
+        136
+      ]
+    },
+    {
+      "key": "block/dirt/hit",
+      "hint": "Block anschlagen, Material dirt",
+      "picks": [
+        179,
+        180,
+        181
+      ]
+    },
+    {
+      "key": "block/dirt/break",
+      "hint": "Block zerbrechen, Material dirt",
+      "picks": [
+        182,
+        183,
+        184
+      ]
+    },
+    {
+      "key": "block/dirt/place",
+      "hint": "Block platzieren, Material dirt",
+      "picks": [
+        185,
+        186,
+        187
+      ]
+    },
+    {
+      "key": "block/stone/step",
+      "hint": "Schritte, Material stone",
+      "picks": [
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "key": "block/stone/run",
+      "hint": "Rennen, Material stone",
+      "picks": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "key": "block/stone/hit",
+      "hint": "Block anschlagen, Material stone",
+      "picks": [
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "key": "block/stone/break",
+      "hint": "Block zerbrechen, Material stone",
+      "picks": [
+        188,
+        189,
+        190
+      ]
+    },
+    {
+      "key": "block/stone/place",
+      "hint": "Block platzieren, Material stone",
+      "picks": [
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "key": "block/sand/step",
+      "hint": "Schritte, Material sand",
+      "picks": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "key": "block/sand/run",
+      "hint": "Rennen, Material sand",
+      "picks": [
+        137,
+        138,
+        139
+      ]
+    },
+    {
+      "key": "block/sand/hit",
+      "hint": "Block anschlagen, Material sand",
+      "picks": [
+        191,
+        192,
+        193
+      ]
+    },
+    {
+      "key": "block/sand/break",
+      "hint": "Block zerbrechen, Material sand",
+      "picks": [
+        194,
+        195,
+        196
+      ]
+    },
+    {
+      "key": "block/sand/place",
+      "hint": "Block platzieren, Material sand",
+      "picks": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "key": "block/gravel/step",
+      "hint": "Schritte, Material gravel",
+      "picks": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "key": "block/gravel/run",
+      "hint": "Rennen, Material gravel",
+      "picks": [
+        140,
+        141,
+        142
+      ]
+    },
+    {
+      "key": "block/gravel/hit",
+      "hint": "Block anschlagen, Material gravel",
+      "picks": [
+        191,
+        192,
+        193
+      ]
+    },
+    {
+      "key": "block/gravel/break",
+      "hint": "Block zerbrechen, Material gravel",
+      "picks": [
+        194,
+        195,
+        196
+      ]
+    },
+    {
+      "key": "block/gravel/place",
+      "hint": "Block platzieren, Material gravel",
+      "picks": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "key": "block/wood/step",
+      "hint": "Schritte, Material wood",
+      "picks": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "key": "block/wood/run",
+      "hint": "Rennen, Material wood",
+      "picks": [
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "key": "block/wood/hit",
+      "hint": "Block anschlagen, Material wood",
+      "picks": [
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "key": "block/wood/break",
+      "hint": "Block zerbrechen, Material wood",
+      "picks": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "key": "block/wood/place",
+      "hint": "Block platzieren, Material wood",
+      "picks": [
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "key": "block/metal/step",
+      "hint": "Schritte, Material metal",
+      "picks": [
+        143,
+        144,
+        145
+      ]
+    },
+    {
+      "key": "block/metal/run",
+      "hint": "Rennen, Material metal",
+      "picks": [
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "key": "block/metal/hit",
+      "hint": "Block anschlagen, Material metal",
+      "picks": [
+        212,
+        213,
+        214
+      ]
+    },
+    {
+      "key": "block/metal/break",
+      "hint": "Block zerbrechen, Material metal",
+      "picks": [
+        215,
+        216,
+        217
+      ]
+    },
+    {
+      "key": "block/metal/place",
+      "hint": "Block platzieren, Material metal",
+      "picks": [
+        218,
+        219,
+        220
+      ]
+    },
+    {
+      "key": "block/snow/step",
+      "hint": "Schritte, Material snow",
+      "picks": [
+        155,
+        156,
+        157
+      ]
+    },
+    {
+      "key": "block/snow/run",
+      "hint": "Rennen, Material snow",
+      "picks": [
+        158,
+        159,
+        160
+      ]
+    },
+    {
+      "key": "block/snow/hit",
+      "hint": "Block anschlagen, Material snow",
+      "picks": [
+        155,
+        156,
+        157
+      ]
+    },
+    {
+      "key": "block/snow/break",
+      "hint": "Block zerbrechen, Material snow",
+      "picks": [
+        158,
+        159,
+        160
+      ]
+    },
+    {
+      "key": "block/snow/place",
+      "hint": "Block platzieren, Material snow",
+      "picks": [
+        173,
+        174,
+        175
+      ]
+    },
+    {
+      "key": "block/ice/step",
+      "hint": "Schritte, Material ice",
+      "picks": [
+        161,
+        162,
+        163
+      ]
+    },
+    {
+      "key": "block/ice/run",
+      "hint": "Rennen, Material ice",
+      "picks": [
+        164,
+        165,
+        166
+      ]
+    },
+    {
+      "key": "block/ice/hit",
+      "hint": "Block anschlagen, Material ice",
+      "picks": [
+        167,
+        168,
+        169
+      ]
+    },
+    {
+      "key": "block/ice/break",
+      "hint": "Block zerbrechen, Material ice",
+      "picks": [
+        170,
+        171,
+        172
+      ]
+    },
+    {
+      "key": "block/ice/place",
+      "hint": "Block platzieren, Material ice",
+      "picks": [
+        176,
+        177,
+        178
+      ]
+    },
+    {
+      "key": "block/glass/step",
+      "hint": "Schritte, Material glass",
+      "picks": [
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "key": "block/glass/run",
+      "hint": "Rennen, Material glass",
+      "picks": [
+        41,
+        42,
+        43
+      ]
+    },
+    {
+      "key": "block/glass/hit",
+      "hint": "Block anschlagen, Material glass",
+      "picks": [
+        203,
+        204,
+        205
+      ]
+    },
+    {
+      "key": "block/glass/break",
+      "hint": "Block zerbrechen, Material glass",
+      "picks": [
+        206,
+        207,
+        208
+      ]
+    },
+    {
+      "key": "block/glass/place",
+      "hint": "Block platzieren, Material glass",
+      "picks": [
+        209,
+        210,
+        211
+      ]
+    },
+    {
+      "key": "block/plant/step",
+      "hint": "Schritte, Material plant",
+      "picks": [
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "key": "block/plant/run",
+      "hint": "Rennen, Material plant",
+      "picks": [
+        118,
+        119,
+        120
+      ]
+    },
+    {
+      "key": "block/plant/hit",
+      "hint": "Block anschlagen, Material plant",
+      "picks": [
+        197,
+        198,
+        199
+      ]
+    },
+    {
+      "key": "block/plant/break",
+      "hint": "Block zerbrechen, Material plant",
+      "picks": [
+        121,
+        122,
+        123
+      ]
+    },
+    {
+      "key": "block/plant/place",
+      "hint": "Block platzieren, Material plant",
+      "picks": [
+        200,
+        201,
+        202
+      ]
+    },
+    {
+      "key": "vehicle/car/start",
+      "hint": "car: start",
+      "picks": [
+        505
+      ]
+    },
+    {
+      "key": "vehicle/car/loop",
+      "hint": "car: loop",
+      "picks": [
+        506
+      ]
+    },
+    {
+      "key": "vehicle/car/accelerate",
+      "hint": "car: accelerate",
+      "picks": [
+        507
+      ]
+    },
+    {
+      "key": "vehicle/car/roll",
+      "hint": "car: roll",
+      "picks": [
+        508
+      ]
+    },
+    {
+      "key": "vehicle/car/brake",
+      "hint": "car: brake",
+      "picks": [
+        509
+      ]
+    },
+    {
+      "key": "vehicle/car/stop",
+      "hint": "car: stop",
+      "picks": [
+        510
+      ]
+    },
+    {
+      "key": "vehicle/truck/start",
+      "hint": "truck: start",
+      "picks": [
+        511
+      ]
+    },
+    {
+      "key": "vehicle/truck/loop",
+      "hint": "truck: loop",
+      "picks": [
+        512
+      ]
+    },
+    {
+      "key": "vehicle/truck/accelerate",
+      "hint": "truck: accelerate",
+      "picks": [
+        513
+      ]
+    },
+    {
+      "key": "vehicle/truck/roll",
+      "hint": "truck: roll",
+      "picks": [
+        514
+      ]
+    },
+    {
+      "key": "vehicle/truck/brake",
+      "hint": "truck: brake",
+      "picks": [
+        515
+      ]
+    },
+    {
+      "key": "vehicle/truck/stop",
+      "hint": "truck: stop",
+      "picks": [
+        516
+      ]
+    },
+    {
+      "key": "vehicle/bus/start",
+      "hint": "bus: start",
+      "picks": [
+        517
+      ]
+    },
+    {
+      "key": "vehicle/bus/loop",
+      "hint": "bus: loop",
+      "picks": [
+        518
+      ]
+    },
+    {
+      "key": "vehicle/bus/accelerate",
+      "hint": "bus: accelerate",
+      "picks": [
+        519
+      ]
+    },
+    {
+      "key": "vehicle/bus/roll",
+      "hint": "bus: roll",
+      "picks": [
+        520
+      ]
+    },
+    {
+      "key": "vehicle/bus/brake",
+      "hint": "bus: brake",
+      "picks": [
+        521
+      ]
+    },
+    {
+      "key": "vehicle/bus/stop",
+      "hint": "bus: stop",
+      "picks": [
+        522
+      ]
+    },
+    {
+      "key": "vehicle/tractor/start",
+      "hint": "tractor: start",
+      "picks": [
+        523
+      ]
+    },
+    {
+      "key": "vehicle/tractor/loop",
+      "hint": "tractor: loop",
+      "picks": [
+        524
+      ]
+    },
+    {
+      "key": "vehicle/tractor/accelerate",
+      "hint": "tractor: accelerate",
+      "picks": [
+        525
+      ]
+    },
+    {
+      "key": "vehicle/tractor/roll",
+      "hint": "tractor: roll",
+      "picks": [
+        526
+      ]
+    },
+    {
+      "key": "vehicle/tractor/brake",
+      "hint": "tractor: brake",
+      "picks": [
+        527
+      ]
+    },
+    {
+      "key": "vehicle/tractor/stop",
+      "hint": "tractor: stop",
+      "picks": [
+        528
+      ]
+    },
+    {
+      "key": "vehicle/rockcrawler/start",
+      "hint": "rockcrawler: start",
+      "picks": [
+        529
+      ]
+    },
+    {
+      "key": "vehicle/rockcrawler/loop",
+      "hint": "rockcrawler: loop",
+      "picks": [
+        530
+      ]
+    },
+    {
+      "key": "vehicle/rockcrawler/accelerate",
+      "hint": "rockcrawler: accelerate",
+      "picks": [
+        531
+      ]
+    },
+    {
+      "key": "vehicle/rockcrawler/roll",
+      "hint": "rockcrawler: roll",
+      "picks": [
+        532
+      ]
+    },
+    {
+      "key": "vehicle/rockcrawler/brake",
+      "hint": "rockcrawler: brake",
+      "picks": [
+        533
+      ]
+    },
+    {
+      "key": "vehicle/rockcrawler/stop",
+      "hint": "rockcrawler: stop",
+      "picks": [
+        534
+      ]
+    },
+    {
+      "key": "vehicle/rover/start",
+      "hint": "rover: start",
+      "picks": [
+        535
+      ]
+    },
+    {
+      "key": "vehicle/rover/loop",
+      "hint": "rover: loop",
+      "picks": [
+        536
+      ]
+    },
+    {
+      "key": "vehicle/rover/accelerate",
+      "hint": "rover: accelerate",
+      "picks": [
+        537
+      ]
+    },
+    {
+      "key": "vehicle/rover/roll",
+      "hint": "rover: roll",
+      "picks": [
+        538
+      ]
+    },
+    {
+      "key": "vehicle/rover/brake",
+      "hint": "rover: brake",
+      "picks": [
+        539
+      ]
+    },
+    {
+      "key": "vehicle/rover/stop",
+      "hint": "rover: stop",
+      "picks": [
+        540
+      ]
+    },
+    {
+      "key": "vehicle/tank/start",
+      "hint": "tank: start",
+      "picks": [
+        1037
+      ]
+    },
+    {
+      "key": "vehicle/tank/loop",
+      "hint": "tank: loop",
+      "picks": [
+        387
+      ]
+    },
+    {
+      "key": "vehicle/tank/stop",
+      "hint": "tank: stop",
+      "picks": [
+        1039
+      ]
+    },
+    {
+      "key": "vehicle/bulldozer/start",
+      "hint": "bulldozer: start",
+      "picks": [
+        1037
+      ]
+    },
+    {
+      "key": "vehicle/bulldozer/loop",
+      "hint": "bulldozer: loop",
+      "picks": [
+        387
+      ]
+    },
+    {
+      "key": "vehicle/bulldozer/stop",
+      "hint": "bulldozer: stop",
+      "picks": [
+        1039
+      ]
+    },
+    {
+      "key": "vehicle/excavator/start",
+      "hint": "excavator: start",
+      "picks": [
+        1037
+      ]
+    },
+    {
+      "key": "vehicle/excavator/loop",
+      "hint": "excavator: loop",
+      "picks": [
+        387
+      ]
+    },
+    {
+      "key": "vehicle/excavator/stop",
+      "hint": "excavator: stop",
+      "picks": [
+        1039
+      ]
+    },
+    {
+      "key": "vehicle/airplane/start",
+      "hint": "airplane: start",
+      "picks": [
+        410
+      ]
+    },
+    {
+      "key": "vehicle/airplane/loop",
+      "hint": "airplane: loop",
+      "picks": [
+        412
+      ]
+    },
+    {
+      "key": "vehicle/airplane/stop",
+      "hint": "airplane: stop",
+      "picks": [
+        1039
+      ]
+    },
+    {
+      "key": "vehicle/helicopter/start",
+      "hint": "helicopter: start",
+      "picks": [
+        413
+      ]
+    },
+    {
+      "key": "vehicle/helicopter/loop",
+      "hint": "helicopter: loop",
+      "picks": [
+        414
+      ]
+    },
+    {
+      "key": "vehicle/helicopter/stop",
+      "hint": "helicopter: stop",
+      "picks": [
+        415
+      ]
+    },
+    {
+      "key": "vehicle/jet/start",
+      "hint": "jet: start",
+      "picks": [
+        416
+      ]
+    },
+    {
+      "key": "vehicle/jet/loop",
+      "hint": "jet: loop",
+      "picks": [
+        417
+      ]
+    },
+    {
+      "key": "vehicle/jet/stop",
+      "hint": "jet: stop",
+      "picks": [
+        1039
+      ]
+    },
+    {
+      "key": "vehicle/rocket/start",
+      "hint": "rocket: start",
+      "picks": [
+        423
+      ]
+    },
+    {
+      "key": "vehicle/rocket/loop",
+      "hint": "rocket: loop",
+      "picks": [
+        426
+      ]
+    },
+    {
+      "key": "vehicle/rocket/stop",
+      "hint": "rocket: stop",
+      "picks": [
+        428
+      ]
+    },
+    {
+      "key": "vehicle/dragster/start",
+      "hint": "dragster: start",
+      "picks": [
+        505
+      ]
+    },
+    {
+      "key": "vehicle/dragster/loop",
+      "hint": "dragster: loop",
+      "picks": [
+        506
+      ]
+    },
+    {
+      "key": "vehicle/dragster/stop",
+      "hint": "dragster: stop",
+      "picks": [
+        510
+      ]
+    },
+    {
+      "key": "vehicle/supercar/start",
+      "hint": "supercar: start",
+      "picks": [
+        505
+      ]
+    },
+    {
+      "key": "vehicle/supercar/loop",
+      "hint": "supercar: loop",
+      "picks": [
+        506
+      ]
+    },
+    {
+      "key": "vehicle/supercar/stop",
+      "hint": "supercar: stop",
+      "picks": [
+        510
+      ]
+    }
+  ],
+  "studio": [
+    {
+      "id": 6001,
+      "name": "Döner-Flugfanfare",
+      "mode": "tonal",
+      "recipe": {
+        "schema": "independent-partials-v1",
+        "duration_s": 0.44,
+        "tracks": [
+          {
+            "points": [
+              {
+                "t": 0,
+                "hz": 392,
+                "amplitude": 0
+              },
+              {
+                "t": 0.008,
+                "hz": 392,
+                "amplitude": 0.29
+              },
+              {
+                "t": 0.1,
+                "hz": 392,
+                "amplitude": 0.11599999999999999
+              },
+              {
+                "t": 0.24,
+                "hz": 392,
+                "amplitude": 0
+              }
+            ]
+          },
+          {
+            "points": [
+              {
+                "t": 0,
+                "hz": 784,
+                "amplitude": 0
+              },
+              {
+                "t": 0.008,
+                "hz": 784,
+                "amplitude": 0.07
+              },
+              {
+                "t": 0.1,
+                "hz": 784,
+                "amplitude": 0.028000000000000004
+              },
+              {
+                "t": 0.24,
+                "hz": 784,
+                "amplitude": 0
+              }
+            ]
+          },
+          {
+            "points": [
+              {
+                "t": 0.1,
+                "hz": 587,
+                "amplitude": 0
+              },
+              {
+                "t": 0.10800000000000001,
+                "hz": 587,
+                "amplitude": 0.29
+              },
+              {
+                "t": 0.2,
+                "hz": 587,
+                "amplitude": 0.11599999999999999
+              },
+              {
+                "t": 0.33999999999999997,
+                "hz": 587,
+                "amplitude": 0
+              }
+            ]
+          },
+          {
+            "points": [
+              {
+                "t": 0.1,
+                "hz": 1174,
+                "amplitude": 0
+              },
+              {
+                "t": 0.10800000000000001,
+                "hz": 1174,
+                "amplitude": 0.07
+              },
+              {
+                "t": 0.2,
+                "hz": 1174,
+                "amplitude": 0.028000000000000004
+              },
+              {
+                "t": 0.33999999999999997,
+                "hz": 1174,
+                "amplitude": 0
+              }
+            ]
+          },
+          {
+            "points": [
+              {
+                "t": 0.2,
+                "hz": 784,
+                "amplitude": 0
+              },
+              {
+                "t": 0.20800000000000002,
+                "hz": 784,
+                "amplitude": 0.29
+              },
+              {
+                "t": 0.30000000000000004,
+                "hz": 784,
+                "amplitude": 0.11599999999999999
+              },
+              {
+                "t": 0.44,
+                "hz": 784,
+                "amplitude": 0
+              }
+            ]
+          },
+          {
+            "points": [
+              {
+                "t": 0.2,
+                "hz": 1568,
+                "amplitude": 0
+              },
+              {
+                "t": 0.20800000000000002,
+                "hz": 1568,
+                "amplitude": 0.07
+              },
+              {
+                "t": 0.30000000000000004,
+                "hz": 1568,
+                "amplitude": 0.028000000000000004
+              },
+              {
+                "t": 0.44,
+                "hz": 1568,
+                "amplitude": 0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

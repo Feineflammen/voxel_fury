@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.claude/
+/Panda3D-1.10/
+/Panda3D-1.10.pz/
+/benchmarks/**/*.log
+/benchmarks/**/*.prof
+/benchmarks/*.progress.json
+/debug_reports/
+/build/chunks/
+/build/release/
+/world/_chunk_native*.pyd
+/world/_chunk_native*.so
+/Export/
+
+# Local play from source
+/worlds/
+/settings.json

@@ -105,12 +105,7 @@ The [Build Windows EXE](.github/workflows/build-windows.yml) workflow runs on ev
 
 GitHub's runners have no sound card, so the EXE's built-in smoke test (`"VOXEL FURY.exe" --release-smoke result.json`) is not run there. Run it on a real Windows PC before a big release.
 
-**To publish a new version**, push a version tag. The workflow then creates a GitHub release with the ZIP attached:
-
-```bash
-git tag v1.0.1
-git push origin v1.0.1
-```
+**To publish a new version:** open **Actions → Build Windows EXE → Run workflow**, enter a version such as `v1.0.1` and click **Run workflow**. When the build is done, a GitHub release with the ZIP is published. Pushing a version tag (`git tag v1.0.1 && git push origin v1.0.1`) does the same.
 
 ### Manually
 

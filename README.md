@@ -101,8 +101,9 @@ The [Build Windows EXE](.github/workflows/build-windows.yml) workflow runs on ev
 1. installs Python 3.13, Node.js 24.14.1 and FFmpeg,
 2. runs all tests,
 3. builds the native chunk accelerator and the game folder with PyInstaller,
-4. starts the EXE once in an offscreen smoke test,
-5. uploads the finished game folder as a build artifact.
+4. uploads the finished game folder as a build artifact.
+
+GitHub's runners have no sound card, so the EXE's built-in smoke test (`"VOXEL FURY.exe" --release-smoke result.json`) is not run there. Run it on a real Windows PC before a big release.
 
 **To publish a new version**, push a version tag. The workflow then creates a GitHub release with the ZIP attached:
 

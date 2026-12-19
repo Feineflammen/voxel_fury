@@ -10,9 +10,17 @@
 </p>
 
 <p align="center">
+  <i>Dreamed up and vibe-coded by <b>der Kurze</b> (“the little one”). I was just the interface to the AI.</i>
+</p>
+
+<p align="center">
   <a href="https://github.com/Feineflammen/voxel_fury/releases/latest"><b>⬇ Download for Windows</b></a>
   ·
   <a href="https://github.com/Feineflammen/voxel_fury/actions/workflows/build-windows.yml"><img src="https://github.com/Feineflammen/voxel_fury/actions/workflows/build-windows.yml/badge.svg" alt="Build status"></a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshot.jpg" alt="VOXEL FURY in Meme Creator mode: a sunny döner landscape with a rocket, a rock crawler, a bulldozer and several sheep" width="800">
 </p>
 
 ---
@@ -141,6 +149,7 @@ More design notes (in German): [vehicles and space travel](FAHRZEUGE_UND_RAUMFAH
 
 ## Credits
 
+- **Idea, game design and testing:** der Kurze. All the code was written by an AI, with me as the interface.
 - **Engine:** [Ursina](https://github.com/pokepetter/ursina) (MIT) on [Panda3D](https://github.com/panda3d/panda3d) (BSD-3-Clause).
 - **Music:** seven instrumental tracks generated with [Mureka](https://www.mureka.ai/).
 - **Sound synthesis:** built on FoleyKit, Pink Trombone (Neil Thapen, Sean LeBlanc), blip8-sounds (Sandra Ramirez Puente), plinkfx (Maximilian Feix), sfxr (Tomas Pettersson) and Engine Sound Generator (Antonio-R1). See [`Geräusche/LIZENZEN.txt`](Geräusche/LIZENZEN.txt).
